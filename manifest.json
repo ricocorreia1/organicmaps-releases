@@ -2,9 +2,15 @@
   "applicationId": "app.organicmaps.profileable",
   "versionCode": 26120704,
   "versionName": "2026.12.07-4",
-  "notes": "Modo avião na rota, rota até a rua acessível mais próxima e atualização OTA.",
+  "notes": "Modo avi\u00e3o na rota, rota at\u00e9 a rua acess\u00edvel mais pr\u00f3xima e atualiza\u00e7\u00e3o OTA.",
   "apks": {
-    "arm64-v8a": { "url": "https://github.com/ricocorreia1/organicmaps-releases/releases/download/v26120704/OrganicMaps-26120704-arm64-v8a.apk", "sha256": "6d234a0716bdbdb8a8a3c6b5e475ed025d4e901ceef88cc2f084ae3364ffa54c" },
-    "x86_64": { "url": "https://github.com/ricocorreia1/organicmaps-releases/releases/download/v26120704/OrganicMaps-26120704-x86_64.apk", "sha256": "d3522d090b08ea37ad49b5bde39f776fdce7c4676a6125741047cab73eedb6f6" }
+    "arm64-v8a": {
+      "url": "https://github.com/ricocorreia1/organicmaps-releases/releases/download/v26120704/OrganicMaps-26120704-arm64-v8a.apk",
+      "sha256": "6d234a0716bdbdb8a8a3c6b5e475ed025d4e901ceef88cc2f084ae3364ffa54c"
+    },
+    "x86_64": {
+      "url": "https://github.com/ricocorreia1/organicmaps-releases/releases/download/v26120704/OrganicMaps-26120704-x86_64.apk",
+      "sha256": "d3522d090b08ea37ad49b5bde39f776fdce7c4676a6125741047cab73eedb6f6"
+    }
   }
 }
